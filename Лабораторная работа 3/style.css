@@ -1,0 +1,199 @@
+* {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    box-sizing: border-box;
+}
+a {
+    color: inherit;
+}
+html {
+    font-family: 'Nunito',sans-serif;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+header {
+    background-color: #3745cf;
+    color: white;
+}
+
+.main_header { 
+    display: flex;
+    justify-content: space-between;
+    padding: 1.5rem;
+}
+
+.logo_wrapper {
+    display: flex;
+     align-items: center;
+     gap: 10px;
+}
+.search_wrapper {
+    display: flex;
+    gap: 8px;
+    flex-direction: column;
+}
+.search_title {
+    font-weight: 400;
+    font-size: 18px;
+}
+.logo_title {
+    font-weight: 700;
+    font-size: 32px;
+}
+
+.search__btn {
+    border: 1px solid black;
+    padding-block: 5px;
+    padding-inline: 10px;
+    border-radius: 10px;
+}
+
+.search__input {
+    padding: 5px;
+}
+
+.main_content {
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+    min-height: 100vh;
+}
+
+.container {
+    margin-inline: auto;
+}
+.left_main_content {
+    padding-top: 6rem;
+        background: -webkit-linear-gradient(90deg, rgb(130, 182, 223), rgb(246, 246, 246));
+        background: -moz-linear-gradient(90deg, rgb(130, 182, 223), rgb(246, 246, 246));
+        background: linear-gradient(90deg, rgb(130, 182, 223), rgb(246, 246, 246));
+        color: white;
+        border-right: 1px solid black;
+}
+.left_main-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+.left_main-list > li {
+    border: 1px solid white;
+    width: 90%;
+    padding-left: 20px;
+    background-color: #20214F;
+    padding-block: 5px;
+    font-weight: 600;
+    border-radius: 15px;
+}
+.center_main_content {
+    background-color: white;
+    border-inline: 1px dashed #3745cf;
+    padding-inline: 16px;
+}
+.right_main_content {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+
+
+.title_wrapper {
+        background: -webkit-linear-gradient(90deg, rgb(130, 182, 223), rgb(246, 246, 246));
+        background: -moz-linear-gradient(90deg, rgb(130, 182, 223), rgb(246, 246, 246));
+        background: linear-gradient(90deg, rgb(130, 182, 223), rgb(246, 246, 246));
+        padding-block: 20px;
+        padding-left: 10px;
+}
+.right_main_title {
+    text-transform: uppercase;
+    color: #3745cf;
+    font-weight: 700;
+}
+.right_main_list {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    padding-inline: 10px;
+}
+.right_main_item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.right_main_item-date {
+    color: #3745cf;
+}
+
+
+.right_main_item-link {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: red;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    width: 60%;
+    margin: 0 auto;
+    padding-right: 20px; 
+}
+
+.right_main_item-link:after {
+    position: static; 
+    content: '';
+    width: 14px;
+    height: 14px;
+    flex-shrink: 0;
+    transform: translateY(20%);
+    background-image: url('./Лабораторная_работа_3/Ресурсы/Images/right.gif');
+    background-repeat: no-repeat;
+}
+
+.center_main_content {
+    padding-top: 2rem;
+}
+.center_info_wrapper {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.center_info_wrapper > img {
+    border: 3px solid #3745cf;
+    padding: 10px;
+    width: 250px;
+    height: 250px;
+}
+
+.center_main_content > h2 {
+    font-weight: 700;
+    font-size: 26px;
+    color: #3745cf;
+    margin-bottom: 1rem;
+}
+
+.footer {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    justify-content: start;
+    align-items: start;
+    background-color: #3745cf;
+    color: white;
+    padding: 16px;
+}
